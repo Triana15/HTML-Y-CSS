@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción - Curso "Estategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2"</title>
+  <style>
+    /* Estilos */
+    body {
+      margin: 0;
+      font-family: "Verdana", "Tahoma", sans-serif;
+      background-color: #f9f9f9;
+      color: #0a2342;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0a2342;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    section {
+      background-color: white;
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #0a2342;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+
+    input, select, textarea, button {
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 0.75rem;
+      border: 2px solid #0a2342;
+      border-radius: 8px;
+      outline: none;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #0066cc;
+      box-shadow: 0 0 4px #0066cc;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 60px; 
+      vertical-align: top; 
+    }
+
+    button {
+      background-color: #0a2342;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      border: none;
+      font-weight: bold;
+    }
+
+    button:hover, button:focus {
+      background-color: #0066cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #0a2342;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    /* Diseño responsivo */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      section {
+        padding: 1.5rem;
+      }
+
+      input, select, textarea, button {
+        font-size: 0.95rem;
+        padding: 0.65rem;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Inscripción al Curso "Estrategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2"</h1>
+    <p>Este curso te acompaña en el proceso de mejorar tu alimentación según el momento en el que estés. Si recién te diagnosticaron diabetes tipo 2 o si ya venís trabajando en tu alimentación y querés seguir aprendiendo, vas a encontrar estrategias pensadas para vos, con contenidos adaptados a distintos niveles de experiencia para mejorar tu salud y/o calidad de vida.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Completá el siguiente formulario</h2>
+      <form action="#" method="post">
+        
+        <div>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Ingresá tu nombre y apellido">
+        </div>
+
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required placeholder="triana@email.com">
+        </div>
+
+        <div>
+          <label for="curso">Seleccioná el nivel que corresponda</label>
+          <select id="curso" name="curso" required>
+            <option value="">-- Seleccioná una opción--</option>
+            <option value="intro">Estrategias Nutricionales Nivel Básico</option>
+            <option value="htmlcss">Estrategias Nutricionales Nivel Intermedio</option>
+            <option value="javascript">Estrategias Nutricionales Nivel Avanzado</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="comentarios">¿Qué esperás del curso?</label>
+          <textarea id="comentarios" name="comentarios" placeholder="Este espacio es para que dejes, dudas, comentarios, lo que te gustaría aprender"></textarea>
+        </div>
+
+        <button type="submit">Enviar inscripción</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Curso "Estrategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2"- Dictado por Lic. en Nutrición Triana Rondón</p>
+  </footer>
+
+</body>
+</html>

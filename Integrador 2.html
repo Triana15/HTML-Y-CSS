@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso "Estrategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2" </title>
+  <style>
+    /* ==== Estilos ==== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Verdana, Geneva, Tahoma, sans-serif, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ==== Header ==== */
+    .header {
+      position: sticky;
+      top: 0;
+      background: #1565c0;
+      color: white;
+      padding: 1rem;
+      z-index: 1000;
+    }
+
+    .header__inner {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header__nav a {
+      margin: 0 0.5rem;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* ==== HERO ==== */
+    .hero {
+      background: #e3f2fd;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0d487b;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 5px;
+      margin-top: 1rem;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #1565c0;
+    }
+
+    /* ==== Cursos ==== */
+    .cursos {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .cursos__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card__img {
+      height: 180px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .card__body {
+      padding: 1rem;
+    }
+
+    .card__desc {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ==== Faq ==== */
+    .faq {
+      background: #f5f5f5;
+      padding: 2rem 1rem;
+    }
+
+    .faq summary {
+      font-weight: bold;
+      cursor: pointer;
+      margin: 0.5rem 0;
+    }
+
+    /* ==== Contacto ==== */
+    .contacto {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    /* ==== Footer ==== */
+    footer {
+      background: #0a2342 
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer a {
+      color: #bbdefb;
+    }
+
+    /* ==== MODAL ==== */
+    .modal {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal__dialog {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      max-width: 500px;
+      width: 90%;
+      position: relative;
+    }
+
+    .modal__close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 25px;
+      height: 25px;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">Cursos Diabetes</div>
+      <nav class="header__nav" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <h1>Curso "Estrategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2" </h1>
+    <p>Este curso te acompaña en el proceso de mejorar tu alimentación. Si recién te diagnosticaron con diabetes tipo 2 o si ya venís trabajando en tu alimentación y querés seguir aprendiendo, vas a encontrar estretegias pensadas para vos, con contenidos adaptados a distintos niveles de experiencia para mejorar tu salud y/o calidad de vida.
+</p>
+    <button class="btn" id="openModal">Más información</button>
+  </section>
+
+  <!-- Cursos -->
+  <section id="cursos" class="cursos">
+    <h2>Cursos disponibles</h2>
+    <div class="cursos__grid">
+
+      <article class="card">
+        <img src="1.jpg" alt="Curso Básico Diabetes" class="card__img">
+        <div class="card__body">
+          <h3>Curso Básico</h3>
+          <p class="card__desc">Ideal para quienes fueron diagnosticados con diabetes recientemente y desean aprender las bases de una alimentación saludable.</p>
+          <a href="#contacto" class="btn">Inscribirme</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="2.jpg" alt="Curso Intermedio Diabetes" class="card__img">
+        <div class="card__body">
+          <h3>Curso Intermedio</h3>
+          <p class="card__desc">Profundiza en el manejo nutricional, control glucémico y hábitos que ayudan a mejorar tu calidad de vida.</p>
+          <a href="#contacto" class="btn">Inscribirme</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="3.jpg" alt="Curso Avanzado Diabetes" class="card__img">
+        <div class="card__body">
+          <h3>Curso Avanzado</h3>
+          <p class="card__desc">Dirigido a quienes buscan un conocimiento más completo, incluye información sobre manejo de nuevas tecnologías en diabetes.</p>
+          <a href="#contacto" class="btn">Inscribirme</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Faq -->
+  <section id="faq" class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Los cursos son online?</summary>
+      <p>Sí, todos los cursos se dictan 100% online y podés acceder desde cualquier dispositivo.</p>
+    </details>
+    <details>
+      <summary>¿Entregan certificado?</summary>
+      <p>Al finalizar cada curso recibirás un certificado digital de finalización.</p>
+    </details>
+    <details>
+      <summary>¿Necesito conocimientos previos?</summary>
+      <p>No. El curso básico no requiere conocimientos previos, podés comenzar desde cero.</p>
+    </details>
+  </section>
+
+  <!-- Contacto-->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tenés dudas? Escribinos:</p>
+    <p>
+      <a href="mailto:info@cursosdiabetes.com">infocursosdiabetes@gmail.com</a> |
+      <a href="tel:+549123456789"> +54 3491312773 </a>
+    </p>
+  </section>
+
+  <!-- Footer-->
+  <footer>
+    <p> Curso "Estrategias Nutricionales Adaptadas para Controlar la Diabetes tipo 2" dictado por Triana Rondón, Lic. en Nutrición </p>
+    <p><a href="#inicio">Volver arriba</a></p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal__dialog" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+      <button class="modal__close" id="closeModal">&times;</button>
+      <h2 id="modalTitle">Sobre los cursos</h2>
+      <p>Estos cursos están diseñados para brindarte herramientas prácticas y actualizadas sobre nutrición y diabetes. Podés elegir el nivel que mejor se adapte a tus conocimientos e intereses.</p>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const openModal = document.getElementById("openModal");
+    const closeModal = document.getElementById("closeModal");
+
+    openModal.addEventListener("click", () => {
+      modal.style.display = "flex";
+    });
+
+    closeModal.addEventListener("click", () => {
+      modal.style.display = "none";
+    });
+
+    window.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
